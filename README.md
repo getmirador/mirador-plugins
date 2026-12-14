@@ -1,28 +1,28 @@
 # Official Mirador plugins
 
-The plugins listed in Plugins… of [Mirador](https://github.com/sodre90/mirador), and offered by its agents when one would help.
+The plugins listed in Plugins… of [Mirador](https://github.com/getmirador/mirador), and offered by its agents when one would help.
 
 `index.json` lists them. Each one lives in a repo of its own, which Mirador clones and builds when the user installs it. Mirador installs the checklist and code review plugins by itself at its first start; they can be removed like any other.
 
 | Plugin | What it does |
 | --- | --- |
-| [Media](https://github.com/sodre90/mirador-media) | Edit a video or a photo with the agent. |
-| [Google Docs](https://github.com/sodre90/mirador-google-docs) | Edit a Google Doc with the agent; changes arrive as suggestions. |
-| [Google Sheets](https://github.com/sodre90/mirador-google-sheets) | Edit a Google Sheet or local `.xlsx` workbook with the agent; you approve each change before sending. |
+| [Media](https://github.com/getmirador/mirador-media) | Edit a video or a photo with the agent. |
+| [Google Docs](https://github.com/getmirador/mirador-google-docs) | Edit a Google Doc with the agent; changes arrive as suggestions. |
+| [Google Sheets](https://github.com/getmirador/mirador-google-sheets) | Edit a Google Sheet or local `.xlsx` workbook with the agent; you approve each change before sending. |
 | [NeoManuscript](https://github.com/akanto/neo-manuscript) | A LaTeX and Markdown editor with a live PDF, which the agent edits with you. |
-| [GitHub](https://github.com/sodre90/mirador-github) | A workspace's GitHub issues and pull requests in a tab beside the chat. |
-| [Jira](https://github.com/sodre90/mirador-jira) | A workspace's Jira issues and sprint board in a tab beside the chat. |
-| [Beads](https://github.com/sodre90/mirador-beads-ui) | A workspace's beads in a tab beside the chat. |
-| [Delegate](https://github.com/sodre90/mirador-delegate) | Hands easy tasks to another profile, such as a local model. |
-| [Race](https://github.com/sodre90/mirador-race) | Several agents race one task, each in a worktree of its own; you take the best work, or combine it. |
-| [LiteLLM](https://github.com/sodre90/mirador-litellm) | What you spent through a LiteLLM proxy, in the statusline and a window of its own. |
-| [Usage](https://github.com/sodre90/mirador-usage) | Where your conversations could spend fewer tokens, on the context meter with Compact now. |
-| [Routines](https://github.com/sodre90/mirador-routines) | Runs a prompt in a workspace on a schedule, each run a conversation of its own. |
+| [GitHub](https://github.com/getmirador/mirador-github) | A workspace's GitHub issues and pull requests in a tab beside the chat. |
+| [Jira](https://github.com/getmirador/mirador-jira) | A workspace's Jira issues and sprint board in a tab beside the chat. |
+| [Beads](https://github.com/getmirador/mirador-beads-ui) | A workspace's beads in a tab beside the chat. |
+| [Delegate](https://github.com/getmirador/mirador-delegate) | Hands easy tasks to another profile, such as a local model. |
+| [Race](https://github.com/getmirador/mirador-race) | Several agents race one task, each in a worktree of its own; you take the best work, or combine it. |
+| [LiteLLM](https://github.com/getmirador/mirador-litellm) | What you spent through a LiteLLM proxy, in the statusline and a window of its own. |
+| [Usage](https://github.com/getmirador/mirador-usage) | Where your conversations could spend fewer tokens, on the context meter with Compact now. |
+| [Routines](https://github.com/getmirador/mirador-routines) | Runs a prompt in a workspace on a schedule, each run a conversation of its own. |
 | [Spectra Council](https://github.com/akanto/spectra-council) | Several models review your code on their own, then argue out each finding. |
-| [To-do](https://github.com/sodre90/mirador-todo) | Your own to-dos for each workspace, in a tab beside the chat and within the agent's reach. |
-| [Commander](https://github.com/sodre90/mirador-commander) | Total Commander-style dual-pane file manager in a workspace tab and standalone window. |
-| [Checklist](https://github.com/sodre90/mirador-checklist) | The steps of the agent's work, ticked as they go. Installed with Mirador. |
-| [Code review](https://github.com/sodre90/mirador-review) | Code reviews and guided tours of the code flow. Installed with Mirador. |
+| [To-do](https://github.com/getmirador/mirador-todo) | Your own to-dos for each workspace, in a tab beside the chat and within the agent's reach. |
+| [Commander](https://github.com/getmirador/mirador-commander) | Total Commander-style dual-pane file manager in a workspace tab and standalone window. |
+| [Checklist](https://github.com/getmirador/mirador-checklist) | The steps of the agent's work, ticked as they go. Installed with Mirador. |
+| [Code review](https://github.com/getmirador/mirador-review) | Code reviews and guided tours of the code flow. Installed with Mirador. |
 
 ## Listing a plugin
 
