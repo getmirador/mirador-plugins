@@ -222,21 +222,22 @@
     {
       "name": "delegate",
       "title": "Delegate",
-      "description": "Hand tasks to specialized profiles and models: a fast Scout for reading and search, an Implementer for worked-out code changes, a Reviewer for fresh-eyes diff reviews, and an Advisor for second opinions on hard bugs and design choices — plus ad-hoc delegation to any profile. Set Delegation to Lead and delegate and the agent plans the work and hands it out.",
+      "description": "Hand tasks to specialized profiles and models: a fast Scout for reading and search, an Implementer for worked-out code changes, a Reviewer for fresh-eyes diff reviews, and an Advisor for second opinions on hard bugs and design choices — plus ad-hoc delegation to any profile. Set Delegation to Fixed rules and the agent plans the work and hands out reading, changes and reviews by rules you pick.",
       "tagline": "Delegate scouting, implementation, code review and advice to specialized profiles and models.",
       "kinds": [
         "canvas"
       ],
       "recommendWhen": "the user wants tasks handed to another profile or a local model, or to save their main model's usage on easy ones",
       "repo": "https://github.com/sodre90/mirador-delegate.git",
-      "release": "0.7.0",
-      "commit": "d4e74d677a9c92d565a42b7d44dba99957fef504",
+      "release": "0.7.1",
+      "commit": "d90001625f7bb2ec8163b702ddd1f08c92d2acdd",
       "api": 38,
       "older": [
         {
           "release": "0.6.0",
           "commit": "7f25ad6c1e585322714e9786130da9bb3d0f220b",
-          "api": 37
+          "api": 37,
+          "description": "Hand tasks to specialized profiles and models: a fast Scout for reading and search, an Implementer for worked-out code changes, a Reviewer for fresh-eyes diff reviews, and an Advisor for second opinions on hard bugs and design choices — plus ad-hoc delegation to any profile. Set Delegation to Lead and delegate and the agent plans the work and hands it out."
         },
         {
           "release": "0.5.0",
