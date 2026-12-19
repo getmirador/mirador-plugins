@@ -22,6 +22,7 @@ The plugins listed in Plugins… of [Mirador](https://github.com/getmirador/mira
 | [To-do](https://github.com/getmirador/mirador-todo) | Your own to-dos for each workspace, in a tab beside the chat and within the agent's reach. |
 | [Commander](https://github.com/getmirador/mirador-commander) | Total Commander-style dual-pane file manager in a workspace tab and standalone window. |
 | [Sequel](https://github.com/getmirador/mirador-sequel) | Multi-database SQL workbench, interactive ER schema graph, visual EXPLAIN tree, and transactional dry-run row-diff approvals. |
+| [Stage](https://github.com/getmirador/mirador-stage) | Live streaming local browser, DevTools console/network/eval, DOM Point-and-Ask, visual diffs, and `.stage.json` suites. |
 | [Checklist](https://github.com/getmirador/mirador-checklist) | The steps of the agent's work, ticked as they go. Installed with Mirador. |
 | [Code review](https://github.com/getmirador/mirador-review) | Code reviews and guided tours of the code flow. Installed with Mirador. |
 

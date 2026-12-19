@@ -614,6 +614,35 @@
       ]
     },
     {
+      "name": "stage",
+      "title": "Stage",
+      "description": "Browse, stream, debug, and visually test your running local web app inside Mirador over direct CDP. Features isolated per-workspace auth profiles and visible Chrome OAuth/SSO login, real-time screencast frames and DevTools hover box-model inspection, full Console/Network payload & Storage drawers with one-click Ask-agent handoff, multi-tab popups, throttling and request mocking, Figma/mockup overlay comparison, and .stage.json visual regression suites alongside 9 MCP tools (stage_tree, stage_act, stage_eval, stage_logs, stage_emulate, stage_snap, stage_diff, stage_inspect, stage_suite).",
+      "recommendWhen": "the user wants to browse, debug, inspect DevTools console or network requests, pin DOM elements, or run visual diffs on a local web app",
+      "repo": "https://github.com/getmirador/mirador-stage.git",
+      "release": "0.3.0",
+      "commit": "08c9920c3d2e67d774b767455760e302ef826ad5",
+      "api": 36,
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"stage-tile\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#ff6e48\"/>\n      <stop offset=\"1\" stop-color=\"#dc2652\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"url(#stage-tile)\"/>\n  <rect x=\"10\" y=\"12\" width=\"44\" height=\"40\" rx=\"6\" fill=\"#fff\" fill-opacity=\".1\" stroke=\"#fff\" stroke-width=\"3.2\"/>\n  <path d=\"M10 22h44\" stroke=\"#fff\" stroke-width=\"2.8\"/>\n  <circle cx=\"16.5\" cy=\"17\" r=\"1.6\" fill=\"#fff\"/>\n  <circle cx=\"22\" cy=\"17\" r=\"1.6\" fill=\"#fff\" opacity=\".75\"/>\n  <circle cx=\"27.5\" cy=\"17\" r=\"1.6\" fill=\"#fff\" opacity=\".5\"/>\n  <circle cx=\"32\" cy=\"37\" r=\"7.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.2\"/>\n  <path d=\"M32 26.5v3M32 44.5v3M21.5 37h3M39.5 37h3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <circle cx=\"32\" cy=\"37\" r=\"3.2\" fill=\"#fde047\"/>\n</svg>",
+      "tagline": "Live streaming local browser, DevTools console/network/eval, DOM Point-and-Ask, visual diffs, and .stage.json suites.",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/08c9920c3d2e67d774b767455760e302ef826ad5/screenshots/live-browser-devtools.png",
+          "caption": "Live streaming local browser with DevTools Network drawer, JSON payloads, and one-click Ask agent"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/08c9920c3d2e67d774b767455760e302ef826ad5/screenshots/pin-and-ask.png",
+          "caption": "DOM Point-and-Ask pinning an element with its CSS box model, selector, computed styles, and note for the agent"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/08c9920c3d2e67d774b767455760e302ef826ad5/screenshots/visual-diff.png",
+          "caption": "Before/after visual diff with split slider, diff overlay, side-by-side comparison, and changed-region summary"
+        }
+      ],
+      "kinds": [
+        "canvas"
+      ]
+    },
+    {
       "name": "checklist",
       "title": "Checklist",
       "description": "A checklist of the steps of the agent's work beside the canvas, which the agent and the user tick as they go.",
