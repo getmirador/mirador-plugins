@@ -581,6 +581,39 @@
       ]
     },
     {
+      "name": "sequel",
+      "title": "Sequel",
+      "description": "Inspect, query, explain, and safely modify databases across PostgreSQL, MySQL, MariaDB, SQLite, ClickHouse, DuckDB, LibSQL/Turso, SQL Server, and Impala (read-only) right beside your agent. Auto-discovers local SQLite/DuckDB files, .env URLs, and docker-compose.yml services while keeping credentials host-only. Includes workspace saved queries, Mirador Settings export/import of workspace connections and queries, an interactive ER diagram, sortable data grid with JSON cell inspector, visual EXPLAIN tree, strictly read-only agent tools (db_connections, db_schema, db_query, db_explain), Add database cards the agent fills in for you to finish with the password (db_add_connection), and transactional BEGIN...ROLLBACK dry-run row-diff approvals (db_propose).",
+      "recommendWhen": "the user wants to inspect database schemas, run SQL queries, analyze EXPLAIN plans, or preview transactional data changes with row-diff approvals",
+      "repo": "https://github.com/getmirador/mirador-sequel.git",
+      "release": "0.1.0",
+      "commit": "73b8a5857ff9d6870d7eff1008d8f847075f3776",
+      "api": 39,
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"sequel-tile\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#0891b2\"/>\n      <stop offset=\"1\" stop-color=\"#164e63\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"url(#sequel-tile)\"/>\n  <path d=\"M12.5 17v26c0 3.04 6.72 5.5 15 5.5s15-2.46 15-5.5V17\" fill=\"#fff\" fill-opacity=\".1\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <ellipse cx=\"27.5\" cy=\"17\" rx=\"15\" ry=\"5.5\" fill=\"#fff\" fill-opacity=\".22\" stroke=\"#fff\" stroke-width=\"3.2\"/>\n  <path d=\"M12.5 30c0 3.04 6.72 5.5 15 5.5s15-2.46 15-5.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linecap=\"round\"/>\n  <circle cx=\"45\" cy=\"44\" r=\"10.2\" fill=\"#10b981\" stroke=\"#14566d\" stroke-width=\"2.6\"/>\n  <path d=\"M42.5 39.4l7.4 4.6-7.4 4.6z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/>\n</svg>",
+      "tagline": "Multi-DB SQL workbench, interactive ER schema graph, EXPLAIN plan tree, and transactional dry-run diffs.",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/73b8a5857ff9d6870d7eff1008d8f847075f3776/screenshots/workbench-query.png",
+          "caption": "SQL workbench with schema explorer, syntax-highlighted editor, sortable grid, and JSON cell inspector"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/73b8a5857ff9d6870d7eff1008d8f847075f3776/screenshots/er-diagram.png",
+          "caption": "Interactive ER schema graph with foreign-key connectors that highlight when a table is selected"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/73b8a5857ff9d6870d7eff1008d8f847075f3776/screenshots/explain-tree.png",
+          "caption": "Visual EXPLAIN plan highlighting full table scans, index lookups, and temporary sorts"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/73b8a5857ff9d6870d7eff1008d8f847075f3776/screenshots/dry-run-diff.png",
+          "caption": "Transactional dry-run row-diff approval card showing exact before and after values before applying"
+        }
+      ],
+      "kinds": [
+        "canvas"
+      ]
+    },
+    {
       "name": "checklist",
       "title": "Checklist",
       "description": "A checklist of the steps of the agent's work beside the canvas, which the agent and the user tick as they go.",
