@@ -706,6 +706,21 @@
           "caption": "A guided tour walks through the code, step by step"
         }
       ]
+    },
+    {
+      "name": "chime",
+      "title": "Chime",
+      "description": "Plays a sound when any conversation's turn ends: a chime for finished, an error sound for failed, a bell for stopped, from the sounds that come with macOS, Windows or your Linux desktop. Its window picks the tone for each moment, sets the volume and turns them all on or off.",
+      "recommendWhen": "the user wants a sound when a conversation finishes, fails or stops",
+      "repo": "https://github.com/MaheshBroDev/mirador-chime.git",
+      "release": "0.4.0",
+      "commit": "8e47064a4ce3b4d0ef136177a3e0a4f826f6d7a7",
+      "api": 39,
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M6 8a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6\" />\n  <path d=\"M10 20a2 2 0 0 0 4 0\" />\n</svg>",
+      "tagline": "A short sound when a conversation's turn ends: finished, failed or stopped.",
+      "kinds": [
+        "canvas"
+      ]
     }
   ],
   "revoked": []
