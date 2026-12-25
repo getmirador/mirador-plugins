@@ -10,8 +10,8 @@
       ],
       "recommendWhen": "the user wants to edit a video or a photo, to show you a moment or a spot in one, or to choose between takes, clips or photos by playing or looking at them",
       "repo": "https://github.com/sodre90/mirador-media.git",
-      "release": "1.1.4",
-      "commit": "978acf811aefa077652894f16a20f65b6882b9ff",
+      "release": "1.2.0",
+      "commit": "fba747159d106edf6d0061e374d69d4423ad3442",
       "api": 2,
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#e5484d\"/><rect x=\"12\" y=\"18\" width=\"40\" height=\"28\" rx=\"4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M28 25v14l11-7z\" fill=\"#fff\"/></svg>",
       "screenshots": [
@@ -64,22 +64,22 @@
       "description": "Edit a Google Sheet or local .xlsx workbook with the agent: it proposes values, formulas, notes, formatting, row or column inserts and deletes, and cell-pinned comments; you edit cells directly, approve each change, and Send writes them with conflict checks and undo.",
       "recommendWhen": "the user wants to read, edit or review a Google Sheet or local .xlsx workbook, or answer its comments",
       "repo": "https://github.com/sodre90/mirador-google-sheets.git",
-      "release": "1.0.0",
-      "commit": "3b2614d620bf0ce15f1204900cb216161de5b395",
+      "release": "1.1.0",
+      "commit": "6fba05eba1396d5e534bc1d80bad751d3b71ed9b",
       "api": 28,
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#188038\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"14\" width=\"36\" height=\"36\" rx=\"4\"/><path d=\"M14 26h36M14 38h36M28 26v24\"/></g></svg>",
       "tagline": "The agent proposes edits, rows, formats and comments on a Google Sheet or .xlsx; you approve what goes in.",
       "screenshots": [
         {
-          "url": "https://raw.githubusercontent.com/sodre90/mirador-google-sheets/3b2614d620bf0ce15f1204900cb216161de5b395/screenshots/proposed-changes.png",
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-google-sheets/6fba05eba1396d5e534bc1d80bad751d3b71ed9b/screenshots/proposed-changes.png",
           "caption": "The agent's cell, formula and row changes show on the sheet and wait for you to approve them"
         },
         {
-          "url": "https://raw.githubusercontent.com/sodre90/mirador-google-sheets/3b2614d620bf0ce15f1204900cb216161de5b395/screenshots/comment-thread.png",
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-google-sheets/6fba05eba1396d5e534bc1d80bad751d3b71ed9b/screenshots/comment-thread.png",
           "caption": "Cell-pinned Google Sheets comments with the agent's reply waiting for approval"
         },
         {
-          "url": "https://raw.githubusercontent.com/sodre90/mirador-google-sheets/3b2614d620bf0ce15f1204900cb216161de5b395/screenshots/ask-the-agent.png",
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-google-sheets/6fba05eba1396d5e534bc1d80bad751d3b71ed9b/screenshots/ask-the-agent.png",
           "caption": "Select a range to format it or ask the agent about those cells"
         }
       ],
@@ -93,8 +93,8 @@
       "description": "Opens a Google Slides presentation in a canvas tab. Your agent reads slides, shapes, tables, speaker notes, and comments, and proposes text, layout, note, formatting, or slide order changes; you edit slides directly, approve each change, and send them to Google Slides with conflict checks.",
       "recommendWhen": "the user wants to write, edit or review a Google Slides presentation, or answer its comments",
       "repo": "https://github.com/getmirador/mirador-google-slides.git",
-      "release": "0.1.0",
-      "commit": "5d0bf0471ef395593f02db9b23693b608525bc85",
+      "release": "0.1.1",
+      "commit": "bda106688bf43d21b69dafe47fc34ea208131488",
       "api": 28,
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#f4b400\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"16\" width=\"40\" height=\"30\" rx=\"4\"/><path d=\"M22 52h20M32 46v6M20 26h14M20 34h24\"/></g></svg>",
       "tagline": "Edit Google Slides with your agent, approve each change, and send when ready",
@@ -414,21 +414,42 @@
     {
       "name": "routines",
       "title": "Routines",
-      "description": "Run a prompt in a workspace or a room on a schedule you set: weekdays, every day, chosen days, every few hours, or a cron line. In a workspace, each routine names a profile and starts a fresh conversation when due; it can keep its runs in a fold of their own in the sidebar, bringing into the list only those that fail, or those that meet a goal you write, and it can stop on a last day you set. Each run leaves a note for the next, which starts with it, so a run can say what changed since the last one. In a room, each routine posts to the room timeline tagging the room agents you chose (or posts a plain scheduled reminder) so everyone sees the run and its thread. The Routines tab shows the week of runs, past and coming, counts down to each routine's next run, edits them, starts one now or skips its next run, and opens the conversation or jumps to the room message of any run.",
+      "description": "Run a prompt in a workspace or a room on a schedule you set: weekdays, every day, chosen days, every few hours, or a cron line. In a workspace, each routine names a profile and starts a fresh conversation when due; it can keep its runs in a fold of their own in the sidebar, bringing into the list only those that fail, or those that meet a goal you write, and it can stop on a last day you set. A routine whose last run still works waits for its next slot, a run past the time limit you set is stopped, and each run says what it cost. Each run leaves a note for the next, which starts with it, so a run can say what changed since the last one. In a room, each routine posts to the room timeline tagging the room agents you chose (or posts a plain scheduled reminder) so everyone sees the run and its thread. The Routines tab shows the week of runs, past and coming, counts down to each routine's next run, edits them, starts one now or skips its next run, and opens the conversation or jumps to the room message of any run.",
       "tagline": "Run scheduled prompts in workspaces and rooms.",
       "kinds": [
         "canvas"
       ],
       "recommendWhen": "the user wants a prompt run in a workspace on a schedule, such as a nightly check, a morning triage or a weekly dependency update",
       "repo": "https://github.com/sodre90/mirador-routines.git",
-      "release": "0.8.1",
-      "commit": "80dbbf7f2d30c41c6cfbfd5b97a905e99cd1a18e",
-      "api": 39,
+      "release": "0.9.0",
+      "commit": "4a067aab7ded7071c17ee32e0c1b130acb4b042c",
+      "api": 42,
       "older": [
+        {
+          "release": "0.8.1",
+          "commit": "80dbbf7f2d30c41c6cfbfd5b97a905e99cd1a18e",
+          "api": 39,
+          "description": "Run a prompt in a workspace or a room on a schedule you set: weekdays, every day, chosen days, every few hours, or a cron line. In a workspace, each routine names a profile and starts a fresh conversation when due; it can keep its runs in a fold of their own in the sidebar, bringing into the list only those that fail, or those that meet a goal you write, and it can stop on a last day you set. Each run leaves a note for the next, which starts with it, so a run can say what changed since the last one. In a room, each routine posts to the room timeline tagging the room agents you chose (or posts a plain scheduled reminder) so everyone sees the run and its thread. The Routines tab shows the week of runs, past and coming, counts down to each routine's next run, edits them, starts one now or skips its next run, and opens the conversation or jumps to the room message of any run.",
+          "screenshots": [
+            {
+              "url": "https://raw.githubusercontent.com/sodre90/mirador-routines/80dbbf7f2d30c41c6cfbfd5b97a905e99cd1a18e/screenshots/runs-in-the-sidebar.png",
+              "caption": "Each run is a conversation of its own, waiting in the sidebar once it's done"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sodre90/mirador-routines/80dbbf7f2d30c41c6cfbfd5b97a905e99cd1a18e/screenshots/routines-and-runs.png",
+              "caption": "The week of runs, past and coming, the routines counting down to their next run, and the recent runs"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sodre90/mirador-routines/80dbbf7f2d30c41c6cfbfd5b97a905e99cd1a18e/screenshots/routine-editor.png",
+              "caption": "Editing a routine: the profile, what to do, the end result you want and when it runs"
+            }
+          ]
+        },
         {
           "release": "0.7.0",
           "commit": "66b7a8ce70d2b7630edd2cdaf9d5b062693ed85a",
           "api": 35,
+          "description": "Run a prompt in a workspace or a room on a schedule you set: weekdays, every day, chosen days, every few hours, or a cron line. In a workspace, each routine names a profile and starts a fresh conversation when due; it can keep its runs in a fold of their own in the sidebar, bringing into the list only those that fail, or those that meet a goal you write, and it can stop on a last day you set. Each run leaves a note for the next, which starts with it, so a run can say what changed since the last one. In a room, each routine posts to the room timeline tagging the room agents you chose (or posts a plain scheduled reminder) so everyone sees the run and its thread. The Routines tab shows the week of runs, past and coming, counts down to each routine's next run, edits them, starts one now or skips its next run, and opens the conversation or jumps to the room message of any run.",
           "screenshots": [
             {
               "url": "https://raw.githubusercontent.com/sodre90/mirador-routines/66b7a8ce70d2b7630edd2cdaf9d5b062693ed85a/screenshots/runs-in-the-sidebar.png",
@@ -469,15 +490,15 @@
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#c026d3\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M38.2 15.1A18 18 0 1 1 25.8 15.1\"/><path d=\"M20.2 13l5.6 2.1-3 5.2\"/><path d=\"M32 22v10l7 4\"/></g></svg>",
       "screenshots": [
         {
-          "url": "https://raw.githubusercontent.com/sodre90/mirador-routines/80dbbf7f2d30c41c6cfbfd5b97a905e99cd1a18e/screenshots/runs-in-the-sidebar.png",
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-routines/4a067aab7ded7071c17ee32e0c1b130acb4b042c/screenshots/runs-in-the-sidebar.png",
           "caption": "Each run is a conversation of its own, waiting in the sidebar once it's done"
         },
         {
-          "url": "https://raw.githubusercontent.com/sodre90/mirador-routines/80dbbf7f2d30c41c6cfbfd5b97a905e99cd1a18e/screenshots/routines-and-runs.png",
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-routines/4a067aab7ded7071c17ee32e0c1b130acb4b042c/screenshots/routines-and-runs.png",
           "caption": "The week of runs, past and coming, the routines counting down to their next run, and the recent runs"
         },
         {
-          "url": "https://raw.githubusercontent.com/sodre90/mirador-routines/80dbbf7f2d30c41c6cfbfd5b97a905e99cd1a18e/screenshots/routine-editor.png",
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-routines/4a067aab7ded7071c17ee32e0c1b130acb4b042c/screenshots/routine-editor.png",
           "caption": "Editing a routine: the profile, what to do, the end result you want and when it runs"
         }
       ]
@@ -551,8 +572,8 @@
       "description": "Browse, compare, copy, move, rename, search, preview, edit, and archive files across your machine with classic Total Commander keyboard shortcuts (F3–F8, Tab, Space, Alt+F7, Ctrl+M, Shift+F2), Quick View, rich HTML/Markdown/media previews, and direct Mirador workspace and chat hand-off.",
       "recommendWhen": "the user wants a Total Commander-style dual-pane file manager to browse, compare, search, batch-rename, archive, or preview files alongside their chat",
       "repo": "https://github.com/sodre90/mirador-commander.git",
-      "release": "0.2.0",
-      "commit": "645f921fcaeebd215b85a957782f603202bbcdb8",
+      "release": "0.3.0",
+      "commit": "619ae73fb2911f48edb528fffad5983bf4826b9e",
       "api": 36,
       "older": [
         {
@@ -579,15 +600,15 @@
       "tagline": "Total Commander-style dual-pane file manager in a workspace tab and standalone window.",
       "screenshots": [
         {
-          "url": "https://raw.githubusercontent.com/sodre90/mirador-commander/645f921fcaeebd215b85a957782f603202bbcdb8/screenshots/dual-pane-commander.png",
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-commander/619ae73fb2911f48edb528fffad5983bf4826b9e/screenshots/dual-pane-commander.png",
           "caption": "Dual-pane file manager with tabs, selection totals, and classic F3–F8 function keys"
         },
         {
-          "url": "https://raw.githubusercontent.com/sodre90/mirador-commander/645f921fcaeebd215b85a957782f603202bbcdb8/screenshots/markdown-viewer.png",
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-commander/619ae73fb2911f48edb528fffad5983bf4826b9e/screenshots/markdown-viewer.png",
           "caption": "Built-in viewer for Markdown, rendered HTML, audio, video, images, code, and hex"
         },
         {
-          "url": "https://raw.githubusercontent.com/sodre90/mirador-commander/645f921fcaeebd215b85a957782f603202bbcdb8/screenshots/multi-rename.png",
+          "url": "https://raw.githubusercontent.com/sodre90/mirador-commander/619ae73fb2911f48edb528fffad5983bf4826b9e/screenshots/multi-rename.png",
           "caption": "Multi-Rename Tool with mask tokens, regex replace, live preview, and one-click Undo"
         }
       ],
@@ -601,26 +622,26 @@
       "description": "Inspect, query, explain, and safely modify databases across PostgreSQL, MySQL, MariaDB, SQLite, ClickHouse, DuckDB, LibSQL/Turso, SQL Server, and Impala (read-only) right beside your agent. Auto-discovers local SQLite/DuckDB files, .env URLs, and docker-compose.yml services while keeping credentials host-only. Includes workspace saved queries, Mirador Settings export/import of workspace connections and queries, an interactive ER diagram, sortable data grid with JSON cell inspector, visual EXPLAIN tree, strictly read-only agent tools (db_connections, db_schema, db_query, db_explain), Add database cards the agent fills in for you to finish with the password (db_add_connection), and transactional BEGIN...ROLLBACK dry-run row-diff approvals (db_propose).",
       "recommendWhen": "the user wants to inspect database schemas, run SQL queries, analyze EXPLAIN plans, or preview transactional data changes with row-diff approvals",
       "repo": "https://github.com/getmirador/mirador-sequel.git",
-      "release": "0.1.0",
-      "commit": "73b8a5857ff9d6870d7eff1008d8f847075f3776",
+      "release": "0.1.1",
+      "commit": "3f5d6926309b985777b6a70aefbfc103a433454a",
       "api": 39,
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"sequel-tile\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#0891b2\"/>\n      <stop offset=\"1\" stop-color=\"#164e63\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"url(#sequel-tile)\"/>\n  <path d=\"M12.5 17v26c0 3.04 6.72 5.5 15 5.5s15-2.46 15-5.5V17\" fill=\"#fff\" fill-opacity=\".1\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <ellipse cx=\"27.5\" cy=\"17\" rx=\"15\" ry=\"5.5\" fill=\"#fff\" fill-opacity=\".22\" stroke=\"#fff\" stroke-width=\"3.2\"/>\n  <path d=\"M12.5 30c0 3.04 6.72 5.5 15 5.5s15-2.46 15-5.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linecap=\"round\"/>\n  <circle cx=\"45\" cy=\"44\" r=\"10.2\" fill=\"#10b981\" stroke=\"#14566d\" stroke-width=\"2.6\"/>\n  <path d=\"M42.5 39.4l7.4 4.6-7.4 4.6z\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/>\n</svg>",
       "tagline": "Multi-DB SQL workbench, interactive ER schema graph, EXPLAIN plan tree, and transactional dry-run diffs.",
       "screenshots": [
         {
-          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/73b8a5857ff9d6870d7eff1008d8f847075f3776/screenshots/workbench-query.png",
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/3f5d6926309b985777b6a70aefbfc103a433454a/screenshots/workbench-query.png",
           "caption": "SQL workbench with schema explorer, syntax-highlighted editor, sortable grid, and JSON cell inspector"
         },
         {
-          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/73b8a5857ff9d6870d7eff1008d8f847075f3776/screenshots/er-diagram.png",
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/3f5d6926309b985777b6a70aefbfc103a433454a/screenshots/er-diagram.png",
           "caption": "Interactive ER schema graph with foreign-key connectors that highlight when a table is selected"
         },
         {
-          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/73b8a5857ff9d6870d7eff1008d8f847075f3776/screenshots/explain-tree.png",
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/3f5d6926309b985777b6a70aefbfc103a433454a/screenshots/explain-tree.png",
           "caption": "Visual EXPLAIN plan highlighting full table scans, index lookups, and temporary sorts"
         },
         {
-          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/73b8a5857ff9d6870d7eff1008d8f847075f3776/screenshots/dry-run-diff.png",
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-sequel/3f5d6926309b985777b6a70aefbfc103a433454a/screenshots/dry-run-diff.png",
           "caption": "Transactional dry-run row-diff approval card showing exact before and after values before applying"
         }
       ],
@@ -631,25 +652,47 @@
     {
       "name": "stage",
       "title": "Stage",
-      "description": "Browse, stream, debug, and visually test your running local web app inside Mirador over direct CDP. Features isolated per-workspace auth profiles and visible Chrome OAuth/SSO login, real-time screencast frames and DevTools hover box-model inspection, full Console/Network payload & Storage drawers with one-click Ask-agent handoff, multi-tab popups, throttling and request mocking, Figma/mockup overlay comparison, and .stage.json visual regression suites alongside 9 MCP tools (stage_tree, stage_act, stage_eval, stage_logs, stage_emulate, stage_snap, stage_diff, stage_inspect, stage_suite).",
+      "description": "Browse, stream, debug, and visually test your running local web app inside Mirador over direct CDP. Features a live page of its own for each conversation, isolated per-workspace auth profiles and visible Chrome OAuth/SSO login, real-time screencast frames and DevTools hover box-model inspection, full Console/Network payload & Storage drawers with one-click Ask-agent handoff, multi-tab popups, throttling and request mocking, Figma/mockup overlay comparison, and .stage.json visual regression suites alongside 9 MCP tools (stage_tree, stage_act, stage_eval, stage_logs, stage_emulate, stage_snap, stage_diff, stage_inspect, stage_suite).",
       "recommendWhen": "the user wants to browse, debug, inspect DevTools console or network requests, pin DOM elements, or run visual diffs on a local web app",
       "repo": "https://github.com/getmirador/mirador-stage.git",
-      "release": "0.3.0",
-      "commit": "08c9920c3d2e67d774b767455760e302ef826ad5",
-      "api": 36,
+      "release": "0.4.0",
+      "commit": "e84b3e576effbe49a709abde60e3e0d2a494deb4",
+      "api": 41,
+      "older": [
+        {
+          "release": "0.3.0",
+          "commit": "08c9920c3d2e67d774b767455760e302ef826ad5",
+          "api": 36,
+          "description": "Browse, stream, debug, and visually test your running local web app inside Mirador over direct CDP. Features isolated per-workspace auth profiles and visible Chrome OAuth/SSO login, real-time screencast frames and DevTools hover box-model inspection, full Console/Network payload & Storage drawers with one-click Ask-agent handoff, multi-tab popups, throttling and request mocking, Figma/mockup overlay comparison, and .stage.json visual regression suites alongside 9 MCP tools (stage_tree, stage_act, stage_eval, stage_logs, stage_emulate, stage_snap, stage_diff, stage_inspect, stage_suite).",
+          "screenshots": [
+            {
+              "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/08c9920c3d2e67d774b767455760e302ef826ad5/screenshots/live-browser-devtools.png",
+              "caption": "Live streaming local browser with DevTools Network drawer, JSON payloads, and one-click Ask agent"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/08c9920c3d2e67d774b767455760e302ef826ad5/screenshots/pin-and-ask.png",
+              "caption": "DOM Point-and-Ask pinning an element with its CSS box model, selector, computed styles, and note for the agent"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/08c9920c3d2e67d774b767455760e302ef826ad5/screenshots/visual-diff.png",
+              "caption": "Before/after visual diff with split slider, diff overlay, side-by-side comparison, and changed-region summary"
+            }
+          ]
+        }
+      ],
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"stage-tile\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#ff6e48\"/>\n      <stop offset=\"1\" stop-color=\"#dc2652\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"url(#stage-tile)\"/>\n  <rect x=\"10\" y=\"12\" width=\"44\" height=\"40\" rx=\"6\" fill=\"#fff\" fill-opacity=\".1\" stroke=\"#fff\" stroke-width=\"3.2\"/>\n  <path d=\"M10 22h44\" stroke=\"#fff\" stroke-width=\"2.8\"/>\n  <circle cx=\"16.5\" cy=\"17\" r=\"1.6\" fill=\"#fff\"/>\n  <circle cx=\"22\" cy=\"17\" r=\"1.6\" fill=\"#fff\" opacity=\".75\"/>\n  <circle cx=\"27.5\" cy=\"17\" r=\"1.6\" fill=\"#fff\" opacity=\".5\"/>\n  <circle cx=\"32\" cy=\"37\" r=\"7.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.2\"/>\n  <path d=\"M32 26.5v3M32 44.5v3M21.5 37h3M39.5 37h3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <circle cx=\"32\" cy=\"37\" r=\"3.2\" fill=\"#fde047\"/>\n</svg>",
       "tagline": "Live streaming local browser, DevTools console/network/eval, DOM Point-and-Ask, visual diffs, and .stage.json suites.",
       "screenshots": [
         {
-          "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/08c9920c3d2e67d774b767455760e302ef826ad5/screenshots/live-browser-devtools.png",
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/e84b3e576effbe49a709abde60e3e0d2a494deb4/screenshots/live-browser-devtools.png",
           "caption": "Live streaming local browser with DevTools Network drawer, JSON payloads, and one-click Ask agent"
         },
         {
-          "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/08c9920c3d2e67d774b767455760e302ef826ad5/screenshots/pin-and-ask.png",
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/e84b3e576effbe49a709abde60e3e0d2a494deb4/screenshots/pin-and-ask.png",
           "caption": "DOM Point-and-Ask pinning an element with its CSS box model, selector, computed styles, and note for the agent"
         },
         {
-          "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/08c9920c3d2e67d774b767455760e302ef826ad5/screenshots/visual-diff.png",
+          "url": "https://raw.githubusercontent.com/getmirador/mirador-stage/e84b3e576effbe49a709abde60e3e0d2a494deb4/screenshots/visual-diff.png",
           "caption": "Before/after visual diff with split slider, diff overlay, side-by-side comparison, and changed-region summary"
         }
       ],
