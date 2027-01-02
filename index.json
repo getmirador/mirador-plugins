@@ -258,8 +258,8 @@
       ],
       "recommendWhen": "the user wants tasks handed to another profile or a local model, or to save their main model's usage on easy ones",
       "repo": "https://github.com/sodre90/mirador-delegate.git",
-      "release": "0.10.0",
-      "commit": "d49e91732a4049bd583e0e7e483c3f7fb48ebdfd",
+      "release": "0.10.1",
+      "commit": "75cbe0978f26d0c4ffe50354fb2d2ab0f30d66d7",
       "api": 38,
       "older": [
         {
